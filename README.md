@@ -67,6 +67,6 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 ## Reflexão final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que aprendi:** _(Aprendi a estruturar uma API REST na prática usando Node.js, Express e banco de dados relacional (MySQL), entendendo como os status HTTP (como 200, 201 e 204), os métodos (GET, POST, PUT, PATCH e DELETE) e as consultas com JOIN funcionam na integração entre o código e o banco.)_
+- **O que foi mais difícil:** _(O maior desafio foi entender a estrutura do projeto e saber exatamente onde modificar os códigos (separando o que é regra de rota, controller, service e consulta SQL) para corrigir os erros nos testes.)_
+- **O que eu faria diferente:** _(Eu mapearia o fluxo dos arquivos do projeto logo no início e rodaria os testes (npm run conferir) com mais frequência a cada pequena alteração, facilitando a identificação de onde mexer quando algo falhar.)_
