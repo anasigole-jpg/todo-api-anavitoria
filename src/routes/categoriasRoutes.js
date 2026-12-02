@@ -6,7 +6,7 @@ const router = express.Router();
 
 router.get("/", categoriaController.listar);
 router.get("/:id", validarId, categoriaController.buscarPorId);
-router.________("/", categoriaController.criar);
-router.________("/:id", validarId, categoriaController.deletar);
+router.post("/", categoriaController.criar);
+router.delete("/:id", validarId, categoriaController.deletar);
 
 module.exports = router;
