@@ -1,7 +1,9 @@
 // SERVICE: a logica de Categoria e o SQL que vai para o banco.
 const { db } = require("../config/db");
+
+
 async function listarCategorias() {
-  const [linhas] = await db.query("SELECT * FROM ____________");
+  const [linhas] = await db.query("SELECT * FROM categorias");
   return linhas;
 }
 async function buscarCategoriaPorId(id) {
@@ -17,7 +19,7 @@ function validarCategoria(dados) {
 async function criarCategoria(dados) {
   const [resultado] = await db.query(
     "INSERT INTO categorias (nome) VALUES (?)",
-    [dados.________],
+    [dados.nome],
   );
   return await buscarCategoriaPorId(resultado.insertId);
 }
@@ -32,5 +34,5 @@ module.exports = {
   listarCategorias,
   buscarCategoriaPorId,
   criarCategoria,
-  deletarCategoria,
+  deletarCategoria
 };

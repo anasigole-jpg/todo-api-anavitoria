@@ -5,7 +5,7 @@ const categoriaService = require("../services/categoriaService");
 // As funcoes do controller entram aqui.
 
 async function listar(req, res) {
-const categorias = await categoriaService.Categorias(req.query);
+const categorias = await categoriaService.listarCategorias(req.query);
 res.status(200).json(categorias);
 }
 
