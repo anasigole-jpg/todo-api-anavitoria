@@ -28,6 +28,7 @@ async function criar(req, res) {
   const tarefa = await tarefaService.criarTarefa(req.body);
   res.status(201).json(tarefa);
 }
+
 async function atualizar(req, res) {
   const erro = tarefaService.validarTarefa(req.body, true);
   if (erro) {

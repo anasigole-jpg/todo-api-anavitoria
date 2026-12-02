@@ -29,4 +29,7 @@ INSERT INTO tarefas (titulo, prioridade, status) VALUES
 ('Lavar a louça', 'media', 'feita', 2),
 ('Arrumar o quarto', 'media', 'a_fazer', 3);
 
-SELECT * FROM tarefas;
+SELECT tarefas.*, categorias.nome AS categoria_nome 
+FROM tarefas 
+LEFT JOIN categorias ON tarefas.categoria_id = categorias.id
+
